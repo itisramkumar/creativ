@@ -9,6 +9,7 @@ import Footer from "./components/Footer.jsx"
 function App(){
   return(
     <BrowserRouter>
+    <ScrollToTop/>
     <main>
       <Navbar/>
       <Routes>
