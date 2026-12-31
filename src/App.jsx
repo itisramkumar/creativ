@@ -5,6 +5,7 @@ import Services from "./components/Services.jsx";
 import About from "./components/About.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx"
+import ScrollToTop from "./components/ScrollToTop.jsx"
 
 function App(){
   return(
