@@ -11,7 +11,7 @@ function App(){
   return(
     <BrowserRouter>
     <ScrollToTop/>
-    <main>
+    
       <Navbar/>
       <Routes>
         <Route path="/" element={<Home/>}></Route>
@@ -20,7 +20,7 @@ function App(){
         <Route path="/contact" element={<Contact/>}></Route>
       </Routes>
       <Footer/>
-    </main>
+    
     </BrowserRouter>
   );
 }
