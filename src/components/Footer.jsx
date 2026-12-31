@@ -21,7 +21,7 @@ function Footer(){
                         </ul>
                     </div>
                     <div className='footer-bottom'>
-                        <p> &copy; 2026 Creative. All rights reserved.</p>
+                        <p> &copy; 2026 Creativ. All rights reserved.</p>
                     </div>
                 </div>
             </footer>
