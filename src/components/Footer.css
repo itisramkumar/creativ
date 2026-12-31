@@ -1,0 +1,47 @@
+@import "../index.css";
+
+.footer{
+    background: var(--text-primary);
+    color: white;
+    padding: 4rem 8% 3.5rem;
+}
+.footer-content{
+    display: grid;
+    grid-template-columns: 2fr 1fr ;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+   
+}
+.footer-data a{
+    
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+}
+.footer a:hover{
+    color: #00BBFF;
+}
+.hover{
+    color: white;
+    text-decoration: none;
+    
+}
+.footer-links li{
+    list-style: none;
+    text-align: left;
+}
+@media screen and (max-width:600px){
+    .footer-content{
+        display: block;
+        text-align: center;
+    }
+    .footer-links li{
+    
+        margin: 10px 85px ;
+    }
+    .footer-bottom{
+        margin-top: 55px;
+    }
+}

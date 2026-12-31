@@ -1,0 +1,111 @@
+@import "../index.css";
+
+.nav-sec{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    height: 80px;
+    padding: 0 2%;
+    background: rgba(255,255,255,.8);
+    backdrop-filter: blur(12px);
+}
+.brand{
+    display: flex;
+    align-items:center;
+    gap: 14px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+.brand-logo{
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+    display: block;
+}
+.brand-name{
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+.nav-links{
+    display: flex;
+    font-size: 1.1rem;
+    font-weight: 500;
+    align-items: center;
+    gap: 32px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: var(--navbar-links);
+    
+}
+.nav-links a:hover{
+    color: #00BBFF;
+}
+
+.menu {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.nav-links .cta{
+    background-color: #00BBFF;
+    width: 95px;
+    padding:10px 20px;
+    border-radius: 8px;
+    color: #0F172A;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+}
+.nav-links .cta:hover{
+    background-color: #00A3E0;
+    color: #0F172A;
+}
+
+@media screen and (max-width:600px){
+    .brand{
+        gap:10px;
+    }
+    .brand-logo{
+        width: 46px;
+        height: 46px;
+    }
+    .brand-name{
+        font-size: 1.5rem;
+        
+    }
+    .menu{
+        display: block;
+    }
+    .nav-links{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        padding: 1rem 0;
+        box-shadow: 0 4px 5px rgba(0,0,0,0.1);
+        max-height: calc(100vh - 60px); 
+        overflow-y: auto;
+    }
+    .nav-links.active{
+        display: flex;
+    }
+    .nav-links a{
+        margin: 1rem 0;
+        text-align: center;
+        width: 100%;
+    }
+}

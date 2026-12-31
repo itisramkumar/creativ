@@ -1,0 +1,38 @@
+@import "../index.css";
+
+.hero-content{
+    position: relative;
+    max-width: 850px;
+    
+    margin: 0 auto;
+    min-height: 720px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+.headline{
+    color: var(--text-primary);
+    font-size: 5rem;
+    font-weight: 700;
+    line-height: 1.15;
+    
+    margin-bottom: 10px;
+    margin-top: 0px;
+}
+.sub-head{
+    color: var(--text-secondary);
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-top: 0px;
+    
+}
+@media screen and (max-width:600px){
+    .headline{
+        font-size: 4rem;
+        margin-bottom: 2rem;
+    }
+    .sub-head{
+        font-size: 5rem;
+    }
+}
