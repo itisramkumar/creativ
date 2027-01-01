@@ -21,7 +21,7 @@ function Footer(){
                         </ul>
                     </div>
                     <div className='footer-bottom'>
-                        <p> &copy; 2026 Creativ. All rights reserved.</p>
+                        <p> &copy; {new Date().getFullYear()} Creativ. All rights reserved.</p>
                     </div>
                 </div>
             </footer>
