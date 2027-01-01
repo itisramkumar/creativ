@@ -8,7 +8,7 @@ function Footer(){
                     <div className="footer-data">
                         <h1>Creativ</h1>
                         <h2>Let's Talk</h2>
-                        <a href="mailto:creativestudios@gmail.com">creativestusios@gmail.com</a>
+                        <a href="mailto:creativestudios@gmail.com">creativestudios@gmail.com</a>
                         <a href="tel:+91 8428048802" aria-label="Call our team">+91 8428048802</a>
                     </div>
 
