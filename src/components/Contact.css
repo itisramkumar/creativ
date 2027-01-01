@@ -58,4 +58,11 @@
     .contact-section{
         width: 300px;
     }
+    .form{
+        width: 265px;
+    }
+    .form button{
+        margin: 10px 20px;
+    }
+
 }
